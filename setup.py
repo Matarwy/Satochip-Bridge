@@ -12,6 +12,8 @@ import subprocess
 from setuptools import setup, find_packages
 from setuptools.command.install import install
 
+import utils.transport
+import utils.session
 MIN_PYTHON_VERSION = "3.6.1"
 _min_python_version_tuple = tuple(map(int, (MIN_PYTHON_VERSION.split("."))))
 
@@ -37,7 +39,7 @@ setup(
         'satochip_bridge': 'satochip_bridge'
     },
     package_data={
-        'satochip_bridge': ['*.png', '*.ico'],
+        'satochip_bridge': ['*.ini', '*.png', '*.ico'],
     },
 
     scripts=['satochip_bridge/SatochipBridge.py'],
